@@ -1,0 +1,2 @@
+total_revenue,total_orders,delivered_orders,total_customers,delivered_customers,average_order_value,average_items_per_order,repeat_customer_rate_pct,average_review_score,on_time_delivery_rate_pct,average_delivery_days,cancellation_rate_pct,freight_revenue
+13221498.11,99441,96478,96096,93358,137.0415857501192,1.1421982213561641,3.0002784978255748,4.156186520855942,91.88763346117965,12.558217098051976,0.6285133898492574,2198275.6399999997

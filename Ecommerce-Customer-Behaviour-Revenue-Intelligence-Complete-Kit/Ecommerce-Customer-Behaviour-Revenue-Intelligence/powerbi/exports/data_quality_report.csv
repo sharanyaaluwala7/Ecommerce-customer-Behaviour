@@ -1,0 +1,10 @@
+table,rows_before,exact_duplicates_removed,rows_after,missing_cells_after
+customers,99441,0,99441,0
+orders,99441,0,99441,4908
+order_items,112650,0,112650,0
+products,32951,0,32951,2448
+sellers,3095,0,3095,0
+order_payments,103886,0,103886,0
+order_reviews,99224,0,99224,145903
+geolocation,1000163,261831,738332,0
+category_translation,71,0,71,0
